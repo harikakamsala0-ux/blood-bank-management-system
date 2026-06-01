@@ -18,6 +18,8 @@ const PORT = process.env.PORT || 3001;
 app.use(bodyParser.json());
 app.use(cors({ origin: "http://localhost:3000" }));
 
+
+
 mongoose.connect(process.env.MONGO_URI)
   .then(() => console.log("✅ MongoDB Connected"))
   .catch((err) => console.error("❌ MongoDB Connection Error:", err));
