@@ -46,6 +46,8 @@ Real-time notifications
 Location-based donor search
 Blood donation scheduling
 Analytics and reporting dashboard
-Author
 
+Author
 Harika Kamsala
+Greeshma Pappusaani
+
